@@ -1,6 +1,6 @@
 # Erick Osterloh — public dossier
 
-CS student (Colorado College, 3.8 GPA). Google SWE intern (Summer 2026), PayNearMe AI intern (Summer 2025). Builder of local inference, agents, and a personal MCP. Plays hoops. Golfer, 11.7 handicap; founder/president of the CC Golf Club.
+CS student (Colorado College, 3.8 GPA). Google SWE intern (Summer 2026), PayNearMe AI intern (Summer 2025). Builder of local inference, agents, and a personal MCP. Plays hoops. Golfer, 11.7 handicap.
 
 ## Folders
 
