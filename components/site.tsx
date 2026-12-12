@@ -234,7 +234,7 @@ export function Site({ starters }: SiteProps) {
               ) : null}
               {capped && !error ? (
                 <p className="text-sm text-[var(--muted)]">
-                  That's enough questions for now.
+                  That&apos;s enough questions for now.
                 </p>
               ) : null}
               <div ref={bottomRef} />

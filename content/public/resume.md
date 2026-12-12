@@ -2,12 +2,11 @@
 
 **Erick Osterloh** · Colorado Springs, CO · eosterloh@gmail.com · github.com/eosterloh · linkedin.com/in/erickosterloh
 
-Formatted resume: https://docs.google.com/document/d/15MY6QCvS4CCGUiHNE69p0wiBzFfXLg8SUr_zQ_u6FnM/edit?tab=t.4ddqfndbcge8
 
 ## Education
 
 **Colorado College**, Colorado Springs, CO — Aug 2024–May 2028  
-B.A. Computer Science, GPA 3.8. Golf Club President/Founder.  
+B.A. Computer Science, GPA 3.8.  
 Courses: Data Structures and Algorithms, Applied Python, Software Design, Computer Organization, Discrete Math, Linear Algebra.
 
 **Coursera** — Jan 2026: Machine Learning Specialization (Andrew Ng).
